@@ -279,7 +279,8 @@ height: 1440
 width: 2560
 // workspace specific configuration: 1200px
 max_window_width: 1200
-)]```
+)]
+```
 
 **Note: This is only available in LeftWM >=0.2.9.**
 
