@@ -370,7 +370,7 @@ would spawn also the children windows on tag 3 even if the parent krita window w
 
 # Scratchpads
 
-A scratchpad is a window which you can call to any tag and hide it when not needed. These windows can be any application which can be run from a terminal. To call a scratchpad you will require a keybind for [ToggleScratchPad](#togglescratchpad).
+A scratchpad is a set of windows which you can call to any tag and hide it when not needed. These windows can be any set of application which can be run from a terminal. To call a scratchpad you will require a keybind for [ToggleScratchPad](#togglescratchpad). When you want to manipulate the currently focused scratchpad, other commands like [ReleaseScratchPad](#releasescratchpad), [AttachScratchPad](#attachscratchpad) and [NextScratchPadWindow/PrevScratchPadWindow](#nextscratchpadwindowprevscratchpadwindow) are available.
 
 Example:
 
