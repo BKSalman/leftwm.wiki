@@ -67,6 +67,9 @@ Note: for config in `toml` please refer to the [legacy documentation](Config-tom
   - [ToggleFullScreen](#togglefullscreen)
   - [ToggleSticky](#togglesticky)
   - [ToggleScratchPad](#togglescratchpad)
+  - [ReleaseScratchPad](#releasescratchpad)
+  - [AttachScratchPad](#attachscratchpad)
+  - [NextScratchPadWindow/PrevScratchPadWindow](#nextscratchpadwindowprevscratchpadwindow)
 
 # Autostart
 
@@ -895,7 +898,7 @@ Example:
 
 ```rust
 (command: ToggleScratchPad,
-value: "Alacritty" # Name set for the scratchpad,
+value: "Alacritty" /* Name set for the scratchpad */,
 modifier: ["modkey"],
 key: "p")
 ```
