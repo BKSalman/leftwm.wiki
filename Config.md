@@ -2,6 +2,7 @@
 
  _All code snippets in this section refer to the file `~/.config/leftwm/config.ron`_  
  All entries require a modifier, even if blank: `modifier: []`
+ For migrating you old config to `ron` please follow this [guide](https://github.com/leftwm/leftwm/wiki/Migrate-Toml-To-Ron).
 
 Note: for config in `toml` please refer to the [legacy documentation](Config-toml).
 
