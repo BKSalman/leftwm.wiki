@@ -337,10 +337,12 @@ workspaces: [
 
 Window rules allow to define how a window matching some properties should be spawned. As of now, a window can be matched by two properties:
 
-* `window_class`, corresponding to the property `WM_CLASS` of a window in a X server. 
+* `window_class`, corresponding to the property `WM_CLASS` of a window in a X server.
 * `window_title`, corresponding to the `_NET_WM_NAME` or the `WM_NAME` of a window. Both will be inspected if a window rule is defined by `window_title`. This takes precedence over `window_class`, since it is more specific.
 
 The properties of a window can be inspected by launching [xprop](https://www.x.org/releases/X11R7.5/doc/man/man1/xprop.1.html) on a terminal and clicking the desired window.
+
+Both `window_class` and `window_title` can be given as an exact string match or regular expression correspoding to [RE2 Syntax](https://github.com/google/re2/wiki/Syntax)
 
 Example:
 
