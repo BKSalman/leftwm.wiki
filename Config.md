@@ -161,7 +161,7 @@ sloppy_mouse_follows_focus = true # Only active with the Sloppy behaviour
 Leftwm supports an ever-growing amount layouts, which define the way that 
 windows are tiled in the workspace.
 
-Default (all layouts, check [this enum](https://github.com/leftwm/leftwm/blob/main/leftwm-core/src/layouts/mod.rs#L21)
+Default (all layouts, check [this enum](https://github.com/leftwm/leftwm/blob/70f0e699be2560a8d96772f0810d2d52f55667ef/leftwm-core/src/layouts/mod.rs#L23)
 for the latest list):
 
 ```rust
